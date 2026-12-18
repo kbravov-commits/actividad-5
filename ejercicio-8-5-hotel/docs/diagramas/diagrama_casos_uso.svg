@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="750" viewBox="0 0 1060 750">
+<defs><marker id="punta" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="12" refY="7" orient="auto"><path d="M1,1 L12,7 L1,13" fill="none" stroke="#333" stroke-width="1.6"/></marker></defs>
+<rect width="1060" height="750" fill="white"/>
+<rect x="250" y="30" width="780" height="690" rx="6" fill="#F7F9FC" stroke="#1F4E79" stroke-width="2"/>
+<text x="270" y="62" font-size="17" font-weight="bold" fill="#1F4E79" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Sistema: Hotel (ejercicio 8.5)</text>
+<g stroke="#222" stroke-width="2.4" fill="none"><circle cx="120" cy="300" r="20" fill="#FFF8E1"/><line x1="120" y1="320" x2="120" y2="385"/><line x1="86" y1="345" x2="154" y2="345"/><line x1="120" y1="385" x2="92" y2="430"/><line x1="120" y1="385" x2="148" y2="430"/></g>
+<text x="120" y="458" font-size="16" font-weight="bold" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Recepcionista</text>
+<line x1="156" y1="345" x2="412.1" y2="185.9" stroke="#222" stroke-width="1.8"/>
+<line x1="156" y1="345" x2="420.5" y2="542.9" stroke="#222" stroke-width="1.8"/>
+<line x1="470.0" y1="320.0" x2="470.0" y2="190.0" stroke="#333" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#punta)"/>
+<text x="510.0" y="255.0" font-size="14" text-anchor="middle" fill="#333" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">«extend»</text>
+<line x1="602.0" y1="360.0" x2="728.0" y2="360.0" stroke="#333" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#punta)"/>
+<text x="665.0" y="350.0" font-size="14" text-anchor="middle" fill="#333" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">«include»</text>
+<line x1="583.6" y1="559.6" x2="746.4" y2="530.4" stroke="#333" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#punta)"/>
+<text x="665.0" y="533.0" font-size="14" text-anchor="middle" fill="#333" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">«include»</text>
+<line x1="583.6" y1="600.4" x2="746.4" y2="629.6" stroke="#333" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#punta)"/>
+<text x="665.0" y="639.0" font-size="14" text-anchor="middle" fill="#333" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">«include»</text>
+<ellipse cx="470" cy="150" rx="132" ry="40" fill="#E8F1FB" stroke="#1F4E79" stroke-width="2"/>
+<text x="470" y="147" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Consultar</text>
+<text x="470" y="168" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">habitaciones</text>
+<ellipse cx="470" cy="360" rx="132" ry="40" fill="#E8F1FB" stroke="#1F4E79" stroke-width="2"/>
+<text x="470" y="357" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Registrar ingreso</text>
+<text x="470" y="378" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">de huésped</text>
+<ellipse cx="470" cy="580" rx="132" ry="40" fill="#E8F1FB" stroke="#1F4E79" stroke-width="2"/>
+<text x="470" y="577" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Registrar salida</text>
+<text x="470" y="598" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">de huésped</text>
+<ellipse cx="860" cy="360" rx="132" ry="40" fill="#EAF6EC" stroke="#2E6B3A" stroke-width="2"/>
+<text x="860" y="357" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Validar datos</text>
+<text x="860" y="378" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">del huésped</text>
+<ellipse cx="860" cy="510" rx="132" ry="40" fill="#EAF6EC" stroke="#2E6B3A" stroke-width="2"/>
+<text x="860" y="507" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Validar fecha</text>
+<text x="860" y="528" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">de salida</text>
+<ellipse cx="860" cy="650" rx="132" ry="40" fill="#EAF6EC" stroke="#2E6B3A" stroke-width="2"/>
+<text x="860" y="647" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">Calcular días y</text>
+<text x="860" y="668" font-size="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">total a pagar</text>
+<text x="625" y="284" font-size="12.5" text-anchor="middle" fill="#555" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">[se escoge una habitación disponible]</text>
+</svg>

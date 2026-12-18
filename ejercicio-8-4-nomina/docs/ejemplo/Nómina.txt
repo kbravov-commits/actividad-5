@@ -1,0 +1,52 @@
+NÓMINA DE EMPLEADOS
+Fecha: 18/12/2026
+==================================================
+Empleado 1
+  Nombre:            Pepito
+  Apellidos:         Pérez
+  Cargo:             Directivo
+  Género:            Masculino
+  Salario por día:   $100.000
+  Días trabajados:   30
+  Otros ingresos:    $800.000
+  Pagos por salud:   $600.000
+  Aporte pensiones:  $300.000
+  Salario mensual:   $2.900.000
+--------------------------------------------------
+Empleado 2
+  Nombre:            Laura Camila
+  Apellidos:         Gómez Ríos
+  Cargo:             Estratégico
+  Género:            Femenino
+  Salario por día:   $90.000
+  Días trabajados:   30
+  Otros ingresos:    $250.000
+  Pagos por salud:   $108.000
+  Aporte pensiones:  $108.000
+  Salario mensual:   $2.734.000
+--------------------------------------------------
+Empleado 3
+  Nombre:            Andrés
+  Apellidos:         Muñoz Vélez
+  Cargo:             Operativo
+  Género:            Masculino
+  Salario por día:   $48.000
+  Días trabajados:   26
+  Otros ingresos:    $120.000
+  Pagos por salud:   $49.920
+  Aporte pensiones:  $49.920
+  Salario mensual:   $1.268.160
+--------------------------------------------------
+Empleado 4
+  Nombre:            Valentina
+  Apellidos:         Restrepo
+  Cargo:             Operativo
+  Género:            Femenino
+  Salario por día:   $48.000
+  Días trabajados:   22
+  Otros ingresos:    $0
+  Pagos por salud:   $42.240
+  Aporte pensiones:  $42.240
+  Salario mensual:   $971.520
+--------------------------------------------------
+TOTAL NÓMINA DE LA EMPRESA: $7.873.680

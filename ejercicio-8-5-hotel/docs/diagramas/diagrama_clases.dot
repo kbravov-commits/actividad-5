@@ -1,0 +1,215 @@
+digraph G {
+graph [fontname="DejaVu Sans", fontsize=13, nodesep=0.45, ranksep=0.75, pad=0.3, bgcolor="white", newrank=true, ordering=out];
+node [shape=plaintext, fontname="DejaVu Sans", fontsize=10];
+edge [fontname="DejaVu Sans", fontsize=9, color="#333333", arrowsize=0.8];
+
+subgraph cluster_pkg { label="hotel"; labeljust=l; style="rounded"; color="#555555"; fontsize=14;
+Principal [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#FFF8E1" COLOR="#7A5C00">
+<TR><TD><B>Principal</B></TD></TR>
+<HR/>
+<TR><TD> </TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT"><U>+main(String[] args)</U></TD></TR>
+</TABLE>>];
+VentanaPrincipal [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#E8F1FB" COLOR="#1F4E79">
+<TR><TD><B>VentanaPrincipal</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">-hotel: Hotel</TD></TR>
+<TR><TD ALIGN="LEFT">-contenedor: Container</TD></TR>
+<TR><TD ALIGN="LEFT">-barraMenu: JMenuBar</TD></TR>
+<TR><TD ALIGN="LEFT">-menu: JMenu</TD></TR>
+<TR><TD ALIGN="LEFT">-itemConsultar, itemSalida, itemSalir: JMenuItem</TD></TR>
+<TR><TD ALIGN="LEFT">-btnConsultar, btnSalida: JButton</TD></TR>
+<TR><TD ALIGN="LEFT">-lblDisponibles, lblOcupadas: JLabel</TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»+VentanaPrincipal(Hotel hotel)</TD></TR>
+<TR><TD ALIGN="LEFT">-inicio()</TD></TR>
+<TR><TD ALIGN="LEFT">+actionPerformed(ActionEvent evento)</TD></TR>
+<TR><TD ALIGN="LEFT">-registrarSalida()</TD></TR>
+<TR><TD ALIGN="LEFT">-actualizarResumen()</TD></TR>
+<TR><TD ALIGN="LEFT">-mostrarError(String mensaje)</TD></TR>
+<TR><TD ALIGN="LEFT">-crearItem(String texto, String nombre, int tecla): JMenuItem</TD></TR>
+<TR><TD ALIGN="LEFT">-crearValor(): JLabel</TD></TR>
+</TABLE>>];
+VentanaHabitaciones [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#E8F1FB" COLOR="#1F4E79">
+<TR><TD><B>VentanaHabitaciones</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT"><U>-FONDO_DISPONIBLE, FONDO_OCUPADA: Color</U></TD></TR>
+<TR><TD ALIGN="LEFT">-propietario: JFrame</TD></TR>
+<TR><TD ALIGN="LEFT">-hotel: Hotel</TD></TR>
+<TR><TD ALIGN="LEFT">-contenedor: Container</TD></TR>
+<TR><TD ALIGN="LEFT">-panelHabitaciones: JPanel</TD></TR>
+<TR><TD ALIGN="LEFT">-etiquetasEstado: JLabel[]</TD></TR>
+<TR><TD ALIGN="LEFT">-campoNumero: JSpinner</TD></TR>
+<TR><TD ALIGN="LEFT">-btnAceptar, btnCancelar: JButton</TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»+VentanaHabitaciones(JFrame propietario, Hotel hotel)</TD></TR>
+<TR><TD ALIGN="LEFT">-inicio()</TD></TR>
+<TR><TD ALIGN="LEFT">+actionPerformed(ActionEvent evento)</TD></TR>
+<TR><TD ALIGN="LEFT">-crearTarjetaHabitacion(Habitacion habitacion): JPanel</TD></TR>
+<TR><TD ALIGN="LEFT">-primeraDisponible(): int</TD></TR>
+</TABLE>>];
+VentanaIngreso [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#E8F1FB" COLOR="#1F4E79">
+<TR><TD><B>VentanaIngreso</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">-hotel: Hotel</TD></TR>
+<TR><TD ALIGN="LEFT">-numeroHabitacion: int</TD></TR>
+<TR><TD ALIGN="LEFT">-contenedor: Container</TD></TR>
+<TR><TD ALIGN="LEFT">-campoFechaIngreso, campoNombre,</TD></TR>
+<TR><TD ALIGN="LEFT">  campoApellidos, campoDocumento: JTextField</TD></TR>
+<TR><TD ALIGN="LEFT">-btnRegistrar, btnCancelar: JButton</TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»+VentanaIngreso(JFrame propietario, Hotel hotel,</TD></TR>
+<TR><TD ALIGN="LEFT">      int numeroHabitacion)</TD></TR>
+<TR><TD ALIGN="LEFT">-inicio()</TD></TR>
+<TR><TD ALIGN="LEFT">+actionPerformed(ActionEvent evento)</TD></TR>
+<TR><TD ALIGN="LEFT">-registrarIngreso()</TD></TR>
+<TR><TD ALIGN="LEFT">-validarLetras(String texto, String nombreCampo, List&lt;String&gt; errores)</TD></TR>
+<TR><TD ALIGN="LEFT">-crearCampo(String nombre): JTextField</TD></TR>
+<TR><TD ALIGN="LEFT">-agregarFila(JPanel panel, int fila, String etiqueta, JTextField campo)</TD></TR>
+</TABLE>>];
+VentanaSalida [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#E8F1FB" COLOR="#1F4E79">
+<TR><TD><B>VentanaSalida</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">-hotel: Hotel</TD></TR>
+<TR><TD ALIGN="LEFT">-numeroHabitacion: int</TD></TR>
+<TR><TD ALIGN="LEFT">-habitacion: Habitacion</TD></TR>
+<TR><TD ALIGN="LEFT">-huesped: Huesped</TD></TR>
+<TR><TD ALIGN="LEFT">-contenedor: Container</TD></TR>
+<TR><TD ALIGN="LEFT">-campoFechaSalida: JTextField</TD></TR>
+<TR><TD ALIGN="LEFT">-lblAviso, lblDias, lblTotal: JLabel</TD></TR>
+<TR><TD ALIGN="LEFT">-btnCalcular, btnRegistrarSalida, btnCancelar: JButton</TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»+VentanaSalida(JFrame propietario, Hotel hotel,</TD></TR>
+<TR><TD ALIGN="LEFT">      int numeroHabitacion)</TD></TR>
+<TR><TD ALIGN="LEFT">-inicio()</TD></TR>
+<TR><TD ALIGN="LEFT">+actionPerformed(ActionEvent evento)</TD></TR>
+<TR><TD ALIGN="LEFT">-validarFechaSalida()</TD></TR>
+<TR><TD ALIGN="LEFT">-calcularTotal()</TD></TR>
+<TR><TD ALIGN="LEFT">-registrarSalida()</TD></TR>
+<TR><TD ALIGN="LEFT">-mostrarAviso(String texto, Color color)</TD></TR>
+<TR><TD ALIGN="LEFT">-agregarDato(JPanel panel, String etiqueta, String valor)</TD></TR>
+<TR><TD ALIGN="LEFT">-crearResultado(String texto): JLabel</TD></TR>
+</TABLE>>];
+Hotel [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#EAF6EC" COLOR="#2E6B3A">
+<TR><TD><B>Hotel</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT"><U>+CANTIDAD_HABITACIONES: int = 10</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+PRECIO_BAJO: double = 120000</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+PRECIO_ALTO: double = 160000</U></TD></TR>
+<TR><TD ALIGN="LEFT">-habitaciones: Habitacion[]</TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»+Hotel()</TD></TR>
+<TR><TD ALIGN="LEFT">+getHabitacion(int numero): Habitacion</TD></TR>
+<TR><TD ALIGN="LEFT">+getHabitaciones(): Habitacion[]</TD></TR>
+<TR><TD ALIGN="LEFT">+esNumeroValido(int numero): boolean</TD></TR>
+<TR><TD ALIGN="LEFT">+estaOcupada(int numero): boolean</TD></TR>
+<TR><TD ALIGN="LEFT">+buscarFechaIngreso(int numero): LocalDate</TD></TR>
+<TR><TD ALIGN="LEFT">+contarDisponibles(): int</TD></TR>
+<TR><TD ALIGN="LEFT">+registrarIngreso(int numero, Huesped huesped): boolean</TD></TR>
+<TR><TD ALIGN="LEFT">+registrarSalida(int numero)</TD></TR>
+</TABLE>>];
+Habitacion [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#EAF6EC" COLOR="#2E6B3A">
+<TR><TD><B>Habitacion</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">-numero: int</TD></TR>
+<TR><TD ALIGN="LEFT">-disponible: boolean</TD></TR>
+<TR><TD ALIGN="LEFT">-precioDia: double</TD></TR>
+<TR><TD ALIGN="LEFT">-huesped: Huesped</TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»+Habitacion(int numero, double precioDia)</TD></TR>
+<TR><TD ALIGN="LEFT">+ocupar(Huesped huesped)</TD></TR>
+<TR><TD ALIGN="LEFT">+liberar()</TD></TR>
+<TR><TD ALIGN="LEFT">+calcularTotalPagar(): double</TD></TR>
+<TR><TD ALIGN="LEFT">+getNumero(): int</TD></TR>
+<TR><TD ALIGN="LEFT">+setNumero(int numero)</TD></TR>
+<TR><TD ALIGN="LEFT">+isDisponible(): boolean</TD></TR>
+<TR><TD ALIGN="LEFT">+setDisponible(boolean disponible)</TD></TR>
+<TR><TD ALIGN="LEFT">+getPrecioDia(): double</TD></TR>
+<TR><TD ALIGN="LEFT">+setPrecioDia(double precioDia)</TD></TR>
+<TR><TD ALIGN="LEFT">+getHuesped(): Huesped</TD></TR>
+<TR><TD ALIGN="LEFT">+setHuesped(Huesped huesped)</TD></TR>
+</TABLE>>];
+Huesped [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#EAF6EC" COLOR="#2E6B3A">
+<TR><TD><B>Huesped</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT"><U>+FORMATO_FECHA: DateTimeFormatter</U></TD></TR>
+<TR><TD ALIGN="LEFT">-nombre: String</TD></TR>
+<TR><TD ALIGN="LEFT">-apellidos: String</TD></TR>
+<TR><TD ALIGN="LEFT">-documentoIdentidad: String</TD></TR>
+<TR><TD ALIGN="LEFT">-fechaIngreso: LocalDate</TD></TR>
+<TR><TD ALIGN="LEFT">-fechaSalida: LocalDate</TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»+Huesped(String nombre, String apellidos,</TD></TR>
+<TR><TD ALIGN="LEFT">      String documentoIdentidad, LocalDate fechaIngreso)</TD></TR>
+<TR><TD ALIGN="LEFT">+calcularDiasAlojamiento(): long</TD></TR>
+<TR><TD ALIGN="LEFT"><U>+convertirFecha(String texto): LocalDate</U></TD></TR>
+<TR><TD ALIGN="LEFT">+getNombreCompleto(): String</TD></TR>
+<TR><TD ALIGN="LEFT">+getNombre(): String</TD></TR>
+<TR><TD ALIGN="LEFT">+setNombre(String nombre)</TD></TR>
+<TR><TD ALIGN="LEFT">+getApellidos(): String</TD></TR>
+<TR><TD ALIGN="LEFT">+setApellidos(String apellidos)</TD></TR>
+<TR><TD ALIGN="LEFT">+getDocumentoIdentidad(): String</TD></TR>
+<TR><TD ALIGN="LEFT">+setDocumentoIdentidad(String documentoIdentidad)</TD></TR>
+<TR><TD ALIGN="LEFT">+getFechaIngreso(): LocalDate</TD></TR>
+<TR><TD ALIGN="LEFT">+setFechaIngreso(LocalDate fechaIngreso)</TD></TR>
+<TR><TD ALIGN="LEFT">+getFechaSalida(): LocalDate</TD></TR>
+<TR><TD ALIGN="LEFT">+setFechaSalida(LocalDate fechaSalida)</TD></TR>
+</TABLE>>];
+Tema [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2" BGCOLOR="#FFF8E1" COLOR="#7A5C00">
+<TR><TD>«utility»</TD></TR>
+<TR><TD><B>Tema</B></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT"><U>+VERDE_OSCURO, VERDE, VERDE_CLARO,</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>  VERDE_SUAVE, AZUL, NARANJA, ROJO,</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>  GRIS, FONDO, BLANCO, BORDE, TEXTO,</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>  TEXTO_SUAVE, FILA_ALTERNA: Color</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+COLOMBIA: Locale</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>-FAMILIA: String</U></TD></TR>
+<HR/>
+<TR><TD ALIGN="LEFT">«constructor»-Tema()</TD></TR>
+<TR><TD ALIGN="LEFT"><U>+aplicar()</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+fuente(int estilo, float tamano): Font</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+crearBoton(String texto, Color color): JButton</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+crearEncabezado(String titulo, String subtitulo): JPanel</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+crearTarjeta(String titulo, JComponent contenido): JPanel</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+crearEtiqueta(String texto): JLabel</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+estilizarCampo(JTextField campo)</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+estilizarTabla(JTable tabla, int... columnasDerecha)</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>+formatoPesos(double valor): String</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>-mezclar(Color a, Color b, float f): Color</U></TD></TR>
+<TR><TD ALIGN="LEFT"><U>-elegirFamilia(String... preferidas): String</U></TD></TR>
+</TABLE>>];
+}
+JFrame [label=<<TABLE BORDER="1" CELLBORDER="0" CELLPADDING="5" BGCOLOR="#EEEEEE" COLOR="#777777"><TR><TD><B>JFrame</B></TD></TR></TABLE>>];
+JDialog [label=<<TABLE BORDER="1" CELLBORDER="0" CELLPADDING="5" BGCOLOR="#EEEEEE" COLOR="#777777"><TR><TD><B>JDialog</B></TD></TR></TABLE>>];
+ActionListener [label=<<TABLE BORDER="1" CELLBORDER="0" CELLPADDING="5" BGCOLOR="#EEEEEE" COLOR="#777777"><TR><TD><FONT POINT-SIZE="9">«interface»</FONT></TD></TR><TR><TD><B>ActionListener</B></TD></TR></TABLE>>];
+{ rank=same; JFrame; ActionListener; }
+{ rank=same; Principal; VentanaPrincipal; JDialog; }
+{ rank=same; VentanaHabitaciones; VentanaSalida; }
+JFrame -> ActionListener [style=invis, minlen=3];
+Principal -> VentanaPrincipal [style=invis]; VentanaPrincipal -> JDialog [style=invis];
+VentanaHabitaciones -> VentanaSalida [style=invis];
+JFrame -> VentanaPrincipal [dir=back, arrowtail=empty, arrowsize=1.2];
+JDialog -> VentanaHabitaciones [dir=back, arrowtail=empty, arrowsize=1.2];
+JDialog -> VentanaSalida [dir=back, arrowtail=empty, arrowsize=1.2];
+JDialog -> VentanaIngreso [dir=back, arrowtail=empty, arrowsize=1.2];
+ActionListener -> VentanaPrincipal [dir=back, arrowtail=empty, style=dashed, arrowsize=1.2, constraint=false];
+VentanaPrincipal -> Principal [dir=back, arrowtail=vee, arrowhead=none, headlabel="1", taillabel="1", labeldistance=1.6, constraint=false];
+VentanaPrincipal -> VentanaHabitaciones [arrowhead=vee, taillabel="1", headlabel="1", labeldistance=1.6];
+VentanaPrincipal -> VentanaSalida [arrowhead=vee, taillabel="1", headlabel="1", labeldistance=1.6];
+VentanaHabitaciones -> VentanaIngreso [arrowhead=vee, taillabel="1", headlabel="1", labeldistance=1.6];
+VentanaSalida -> Hotel [arrowhead=vee, taillabel="1", headlabel="1", labeldistance=1.6, xlabel="-hotel"];
+VentanaIngreso -> Hotel [arrowhead=vee, taillabel="1", headlabel="1", labeldistance=1.6, xlabel="-hotel"];
+Hotel -> Habitacion [dir=both, arrowtail=diamond, arrowhead=vee, arrowsize=1.1, taillabel="1", headlabel="10", labeldistance=2, xlabel="-habitaciones"];
+Habitacion -> Huesped [arrowhead=vee, taillabel="1", headlabel="0..1", labeldistance=1.6, xlabel="-huesped"];
+NotaTema [shape=note, fontsize=9.5, style=filled, fillcolor="#FFFDE7", color="#9E9D24", label="Todas las ventanas usan Tema\l(colores, botones, encabezados\ly formato de pesos)\l"];
+Tema -> NotaTema [style=dashed, arrowhead=none, color="#9E9D24"];
+NotaAL [shape=note, fontsize=9.5, style=filled, fillcolor="#FFFDE7", color="#9E9D24", label="VentanaHabitaciones, VentanaIngreso y\lVentanaSalida también implementan ActionListener\l"];
+ActionListener -> NotaAL [style=dashed, arrowhead=none, color="#9E9D24"];
+NotaHotel [shape=note, fontsize=9.5, style=filled, fillcolor="#FFFDE7", color="#9E9D24", label="VentanaPrincipal y VentanaHabitaciones\ltambién guardan una referencia -hotel: Hotel\l"];
+Hotel -> NotaHotel [style=dashed, arrowhead=none, color="#9E9D24"];
+{ rank=same; NotaAL; JDialog; }
+{ rank=same; Hotel; NotaHotel; Tema; }
+NotaHotel -> Tema [style=invis];
+}
